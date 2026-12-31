@@ -5,10 +5,10 @@
 ### Adaptive Revenue Recovery for Recurring Payments
 Recover legitimate recurring-payment revenue intelligently — while deterministic safety rules remain in control.
 
-[![Buildathon](https://img.shields.io/badge/Razorpay%20Buildathon-2026-orange?style=flat-square)](https://github.com/vishalinipg/Revora)
-[![Track 03](https://img.shields.io/badge/Track%2003-AI%20Revenue%20Recovery-blue?style=flat-square)](https://github.com/vishalinipg/Revora)
-[![Backend Tests](https://img.shields.io/badge/Backend%20Tests-65%2F65%20Passed-emerald?style=flat-square)](https://github.com/vishalinipg/Revora)
-[![E2E Verification](https://img.shields.io/badge/E2E%20Verification-17%2F17%20Passed-cyan?style=flat-square)](https://github.com/vishalinipg/Revora)
+[![Buildathon](https://img.shields.io/badge/Razorpay%20Buildathon-2026-orange?style=flat-square)](https://github.com/vishalinipg/revora)
+[![Track 03](https://img.shields.io/badge/Track%2003-AI%20Revenue%20Recovery-blue?style=flat-square)](https://github.com/vishalinipg/revora)
+[![Backend Tests](https://img.shields.io/badge/Backend%20Tests-65%2F65%20Passed-emerald?style=flat-square)](https://github.com/vishalinipg/revora)
+[![E2E Verification](https://img.shields.io/badge/E2E%20Verification-17%2F17%20Passed-cyan?style=flat-square)](https://github.com/vishalinipg/revora)
 [![Next.js](https://img.shields.io/badge/Frontend-Next.js%2016-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI%201.0-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com/)
 
@@ -25,7 +25,7 @@ Recover legitimate recurring-payment revenue intelligently — while determinist
 | Resource | Description | Target |
 | :--- | :--- | :--- |
 | 🚀 **Live Demo** | Cloud-hosted web application | [https://revora-bice.vercel.app/](https://revora-bice.vercel.app/) |
-| 💻 **GitHub Repository** | Source code, test suites & architecture documentation | [https://github.com/vishalinipg/Revora](https://github.com/vishalinipg/Revora) |
+| 💻 **GitHub Repository** | Source code, test suites & architecture documentation | [https://github.com/vishalinipg/Revora](https://github.com/vishalinipg/revora) |
 | 🎥 **Pitch / Demo Video** | Project overview and system demonstration | [https://youtu.be/ReCY_6PyoLw](https://youtu.be/ReCY_6PyoLw) |
 
 ---
